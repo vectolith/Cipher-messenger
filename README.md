@@ -1,4 +1,10 @@
-# Phase 0: Local Matrix homeserver
+# Cipher Messenger
+
+## Vectolith product
+
+Cipher Messenger is a Vectolith product. Its current lifecycle is Phase 0 protocol validation; this repository does not yet contain a custom client or establish a released messaging service.
+
+## Phase 0: Local Matrix homeserver
 
 Goal: prove real end-to-end encryption works on infrastructure you control,
 using an existing, already-trusted client (Element) — before writing a
